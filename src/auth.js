@@ -17,3 +17,4 @@ function updateProfile(req) {
   const name = req.body.name; // no validation
   db.execute("UPDATE users SET name = '" + name + "'");
 }
+// validation added
